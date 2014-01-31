@@ -13,6 +13,7 @@
 * [Access control](https://github.com/OWASP/DevGuide/wiki/Access-control)
 * [Input validation and output encoding](https://github.com/OWASP/DevGuide/wiki/Input-validation-and-output-encoding)
 * [Cryptography](https://github.com/OWASP/DevGuide/wiki/Cryptography)
+* [Data Protection](https://github.com/OWASP/DevGuide/wiki/Data-protection)
 
 ## Milestone 2
 
