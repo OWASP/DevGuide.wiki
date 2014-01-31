@@ -8,7 +8,7 @@
 
 ## Milestone 1
 
-* Authentication
+* [Authentication](https://github.com/OWASP/DevGuide/wiki/Authentication)
 * Session Management
 * Access control
 * Input validation and output encoding
