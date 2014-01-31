@@ -9,10 +9,10 @@
 ## Milestone 1
 
 * [Authentication](https://github.com/OWASP/DevGuide/wiki/Authentication)
-* Session Management
-* Access control
-* Input validation and output encoding
-* Cryptography - Kevin Wall
+* [Session management](https://github.com/OWASP/DevGuide/wiki/Session-Management)
+* [Access control](https://github.com/OWASP/DevGuide/wiki/Access-control)
+* [Input validation and output encoding]((https://github.com/OWASP/DevGuide/wiki/Input-validation-and-output-encoding)
+* [Cryptography](https://github.com/OWASP/DevGuide/wiki/Cryptography)
 
 ## Milestone 2
 
