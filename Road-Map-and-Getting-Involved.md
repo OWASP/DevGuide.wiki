@@ -1,5 +1,3 @@
-# Welcome to the DevGuide wiki!
-
 ## 2014 Planning
 
 * Create a workable plan for 2014
