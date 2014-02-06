@@ -25,4 +25,4 @@ The primary audience for the new version of the Developer Guide is Architects an
 
 ##Project Leader
 
-* [Andrew van der Stock](vanderaj@owasp.org)
+* Andrew van der Stock <vanderaj@owasp.org>
