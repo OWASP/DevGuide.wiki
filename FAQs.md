@@ -5,7 +5,7 @@ We are hoping to have the [first milestone](https://github.com/OWASP/DevGuide/wi
 Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide), introduce yourself, go find something that needs fixing in the [GitHub issue list](https://github.com/OWASP/DevGuide/issues) and then fix it and mail it back to us. We'll take it from there!
 
 ###I really want to help big time. How do I get involved?
-Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide), introduce yourself, go find something that needs writing or missing [https://github.com/OWASP/DevGuide/wiki/Road-Map-and-Getting-Involved](here), write the first draft and mail it to us on the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide). We'll take it from there! 
+Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide), introduce yourself, go find something that needs writing or missing [here](https://github.com/OWASP/DevGuide/wiki/Road-Map-and-Getting-Involved), write the first draft and mail it to us on the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide). We'll take it from there! 
 
 ###How do I get commit privileges on GitHub?
 Write something for the Guide and send a pull request. Rinse and repeat! :) Or provide so many fixes that we give in and let you have at it directly.
