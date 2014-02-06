@@ -48,3 +48,5 @@ Some of the ways you can help:
 * Diagrams
 * Graphic design
 * Code snippets in your favorite language
+
+[See more detailed instructions on the FAQ page.](https://github.com/OWASP/DevGuide/wiki/FAQs)
