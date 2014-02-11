@@ -9,3 +9,6 @@ Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide
 
 ###How do I get commit privileges on GitHub?
 Write something for the Guide and send a pull request. Rinse and repeat! :) Or provide so many fixes that we give in and let you have at it directly.
+
+###Which markdown is the guide using to write the 3.0 version?
+The guide will be using [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown).
