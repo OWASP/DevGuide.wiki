@@ -10,7 +10,7 @@ Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide
 ###How do I get commit privileges on GitHub?
 Write something for the Guide and send a pull request. Rinse and repeat! :) Or provide so many fixes that we give in and let you have at it directly.
 
-###Are there preferred order, content hierarchy, and visual guidelines for new chapters?
+###Are there preferred order, content hierarchy, and visual guidelines for new or rewritten chapters?
 For most topics this preferred [sample layout template](https://github.com/OWASP/DevGuide/wiki/Sample-Chapter-Layout) can be used. If better understanding can be had from diverging from this convention, please submit your content. We will happily look over your work to help developers all across the globe build more safe web applications.
 
 ###Which markdown is the guide using to write the 3.0 version?
