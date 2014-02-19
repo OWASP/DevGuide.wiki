@@ -1,3 +1,7 @@
+Below is the preferred sample layout template which you can use to outline and fill out your content in an effort to maintain visual and logical consistency within the guide.
+
+***
+
 ## Background
 
 
@@ -24,3 +28,5 @@ How to build a secure <thing> using Control to help you
 e.g. shared knowledge questions or answers, or dynamic SQL queries
 
 ## References
+
+***
