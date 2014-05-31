@@ -7,7 +7,7 @@
 ## Milestone 1 - April 30, 2014
 
 * [Authentication](https://github.com/OWASP/DevGuide/wiki/Authentication) - AJV
-* [Session management](https://github.com/OWASP/DevGuide/wiki/Session-Management)
+* [Session management](https://github.com/OWASP/DevGuide/wiki/Session-Management) - CHY
 * [Access control](https://github.com/OWASP/DevGuide/wiki/Access-control)
 * [Input validation and output encoding](https://github.com/OWASP/DevGuide/wiki/Input-validation-and-output-encoding)
 * [Cryptography](https://github.com/OWASP/DevGuide/wiki/Cryptography) - Kevin Wall
