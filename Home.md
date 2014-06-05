@@ -26,3 +26,29 @@ The primary audience for the new version of the Developer Guide is Architects an
 ##Project Leader
 
 * Andrew van der Stock <vanderaj@owasp.org>
+
+
+## Old Versions
+* OWASP Developer Guide 3.0 (current development)
+
+* ~~OWASP Developer Guide 2010~~ (abandoned)
+
+* OWASP Developer Guide 2.0 (July 2005)
+  * English Word | PDF (to be linked?)
+  * Japanse Word | PDF (to be linked?)
+  * Spanish Word | PDF (to be linked?)
+  
+   
+* OWASP Developer Guide 1.1.1
+  * English PDF (to be linked?)
+  * We are looking for the original Word or XML document
+
+
+* OWASP Developer Guide 1.1 (September 2002)
+  * English PDF (to be linked?)
+  * We are looking for the original Word document
+
+  
+* OWASP Developer Guide 1.0 (June 2002)
+  * English PDF
+  * We are looking for the original Word document
