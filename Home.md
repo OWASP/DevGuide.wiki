@@ -1,6 +1,6 @@
 #OWASP Developer Guide
 
-The OWASP Developer Guide 2014 is a dramatic re-write of one of OWASP's first and most downloaded projects. The focus moves from countermeasures and weaknesses to secure software engineering. [See how you can help.](https://github.com/OWASP/DevGuide/wiki/Road-Map-and-Getting-Involved)
+The OWASP Developer Guide 2014 is a dramatic re-write of one of OWASP's first and most downloaded projects. The focus moves from countermeasures and weaknesses to secure software engineering. [See how you can help.](https://github.com/OWASP/DevGuide/wiki/Road-Map)
 
 ##Introduction
 
