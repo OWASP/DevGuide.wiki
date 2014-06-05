@@ -1,5 +1,5 @@
 ###When will the new version be released?
-We are hoping to have the [first milestone](https://github.com/OWASP/DevGuide/wiki/Road-Map-and-Getting-Involved#wiki-milestone-1---april-30-2014), consisting of the Authentication, Session Management, Access Control, Input validation and output encoding, and Data Protection chapters complete by Q2 2014. If we get more volunteers, sooner.
+We are hoping to have the [first milestone](https://github.com/OWASP/DevGuide/wiki/Road-Map#wiki-milestone-1---april-30-2014), consisting of the Authentication, Session Management, Access Control, Input validation and output encoding, and Data Protection chapters complete by Q2 2014. If we get more volunteers, sooner.
 
 ###I only have a few minutes per month to help! How do I get involved?
 Please join the [mail list](https://lists.owasp.org/mailman/listinfo/owasp-guide), introduce yourself, go find something that needs fixing in the [GitHub issue list](https://github.com/OWASP/DevGuide/issues) and then fix it and mail it back to us. We'll take it from there!
