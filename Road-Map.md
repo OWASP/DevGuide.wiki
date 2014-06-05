@@ -35,18 +35,3 @@
 * Peer review
 * PDF publication and migration to owasp.org
 * Start planning for the 2015 update
-
-##Getting involved
-
-Involvement in the development and promotion of Developer Guide is actively encouraged!
-
-You do not have to be a security expert in order to contribute.
-
-Some of the ways you can help:
-* Technical editing
-* Review
-* Diagrams
-* Graphic design
-* Code snippets in your favorite language
-
-[See more detailed instructions on the FAQ page.](https://github.com/OWASP/DevGuide/wiki/FAQs)
