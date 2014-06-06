@@ -33,22 +33,22 @@ The primary audience for the new version of the Developer Guide is Architects an
 
 * ~~OWASP Developer Guide 2010~~ (abandoned)
 
-* OWASP Developer Guide 2.0 (July 2005)
+* [OWASP Developer Guide 2.0](https://github.com/OWASP/DevGuide/tree/382fe2bc834beaf9dd50fc195e09329be6f7116f/DevGuide2.0) (July 2005)
   * English Word | PDF (to be linked?)
   * Japanse Word | PDF (to be linked?)
   * Spanish Word | PDF (to be linked?)
   
    
-* OWASP Developer Guide 1.1.1
+* [OWASP Developer Guide 1.1.1](https://github.com/OWASP/DevGuide/tree/71dfba584c0b11443b19a6caf47b9f1adc641679/DevGuide1.1.1)
   * English PDF (to be linked?)
   * We are looking for the original Word or XML document
 
 
-* OWASP Developer Guide 1.1 (September 2002)
+* [OWASP Developer Guide 1.1](https://github.com/OWASP/DevGuide/tree/22228a88e380ca4b0b88cbb959b32a11174263cd/DevGuide1.1) (September 2002)
   * English PDF (to be linked?)
   * We are looking for the original Word document
 
   
-* OWASP Developer Guide 1.0 (June 2002)
+* [OWASP Developer Guide 1.0](https://github.com/OWASP/DevGuide/tree/1d24d140de3724b6f95655e53b8d0cc6689fbfd8/DevGuide1.0) (June 2002)
   * English PDF
   * We are looking for the original Word document
