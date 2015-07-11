@@ -23,13 +23,14 @@ We are re-factoring the original material from the Developer Guide 2.0, released
 
 The primary audience for the new version of the Developer Guide is Architects and Developers. The Developer Guide can still be used by penetration testers who want to move up to software verification or improve their craft, but the primary focus will become how to implement secure software from first principles. 
 
-##Project Leader
+##Project Leaders
 
-* Andrew van der Stock <vanderaj@owasp.org>
+* Brad Chesney <bradchesney79@gmail.com>
+* Steven van der Baan <steven.van.der.baan@owasp.org>
 
 
 ## Old Versions
-* OWASP Developer Guide 3.0 (current development)
+* OWASP Developer Guide 3.0 (current development - master branch)
 
 * ~~OWASP Developer Guide 2010~~ (abandoned)
 
