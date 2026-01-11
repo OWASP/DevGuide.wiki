@@ -1,3 +1,5 @@
+This is the Developer Guide wiki page for version 3.0, a rewrite from 2014 through to 2021 which was never released
+
 # OWASP Developer Guide
 
 The OWASP Developer Guide 2014 is a dramatic re-write of one of OWASP's first and most downloaded projects. The focus moves from countermeasures and weaknesses to secure software engineering. [See our roadmap.](https://github.com/OWASP/DevGuide/wiki/Road-Map)
