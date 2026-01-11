@@ -32,7 +32,7 @@ The primary audience for the new version of the Developer Guide is Architects an
 
 ## Old Versions
 
-- [OWASP Developer Guide 3.0](https://github.com/OWASP/DevGuide/tree/3.0/DevGuide3.0))
+- [OWASP Developer Guide 3.0](https://github.com/OWASP/DevGuide/tree/3.0/DevGuide3.0)
 
 - ~~OWASP Developer Guide 2010~~ (abandoned)
 
